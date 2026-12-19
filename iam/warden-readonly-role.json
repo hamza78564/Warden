@@ -1,0 +1,25 @@
+{
+  "_comment": "Read-only role Warden assumes to collect logs (spec 8: least privilege, no stored credentials). Replace WARDEN_ACCOUNT_ID, YOUR_EXTERNAL_ID and YOUR_CLOUDTRAIL_BUCKET.",
+  "RoleName": "WardenReadOnly",
+  "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [{
+      "Effect": "Allow",
+      "Principal": {"AWS": "arn:aws:iam::WARDEN_ACCOUNT_ID:root"},
+      "Action": "sts:AssumeRole",
+      "Condition": {"StringEquals": {"sts:ExternalId": "YOUR_EXTERNAL_ID"}}
+    }]
+  },
+  "PermissionsPolicy": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {"Sid": "ReadCloudTrailFiles", "Effect": "Allow", "Action": ["s3:GetObject", "s3:ListBucket"],
+       "Resource": ["arn:aws:s3:::YOUR_CLOUDTRAIL_BUCKET", "arn:aws:s3:::YOUR_CLOUDTRAIL_BUCKET/*"]},
+      {"Sid": "ReadFindingsAndMetadata", "Effect": "Allow",
+       "Action": ["cloudtrail:LookupEvents", "cloudtrail:DescribeTrails", "guardduty:ListFindings", "guardduty:GetFindings",
+                  "guardduty:ListDetectors", "logs:FilterLogEvents", "logs:DescribeLogGroups", "ec2:DescribeFlowLogs",
+                  "iam:GetAccountSummary"],
+       "Resource": "*"}
+    ]
+  }
+}

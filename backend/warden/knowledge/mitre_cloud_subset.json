@@ -1,0 +1,1128 @@
+{
+ "type": "bundle",
+ "id": "bundle--warden-starter",
+ "_comment": "Starter subset of MITRE ATT&CK techniques relevant to small cloud teams, in STIX 2.1 attack-pattern shape. Descriptions are short summaries written for Warden. Drop the full enterprise-attack.json from https://github.com/mitre-attack/attack-stix-data into WARDEN_KB_DIR to use all techniques.",
+ "objects": [
+  {
+   "type": "attack-pattern",
+   "name": "Brute Force",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1110"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "credential-access"
+    }
+   ],
+   "description": "Adversaries try many passwords against an account until one works. Signs: a burst of failed sign-ins from one address or against one user, often from anonymizing networks such as Tor, sometimes followed by a success. Mitigate with multi-factor authentication, account lockout and blocking the source."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Password Spraying",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1110.003"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "credential-access"
+    }
+   ],
+   "description": "A few common passwords are tried across many different accounts to avoid lockouts. Signs: failed sign-ins for many usernames from one or a few addresses within a short time."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Valid Accounts: Cloud Accounts",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1078.004"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ],
+   "description": "Adversaries sign in with real cloud credentials they obtained by guessing, phishing or leaks. Activity looks legitimate but comes from new locations, devices or at odd times, and often skips MFA. Response: suspend the identity, rotate its credentials and review what it touched."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Cloud Infrastructure Discovery",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1580"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "discovery"
+    }
+   ],
+   "description": "After getting in, adversaries list what exists in the cloud account: instances, buckets, databases. Signs: Describe*, List* and GetCallerIdentity calls right after a suspicious sign-in."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Account Discovery: Cloud Account",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1087.004"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "discovery"
+    }
+   ],
+   "description": "Adversaries enumerate users, roles and groups (for example IAM ListUsers or ListRoles) to find more privileged identities to target."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Cloud Storage Object Discovery",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1619"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "discovery"
+    }
+   ],
+   "description": "Listing buckets and objects to locate valuable data such as backups or exports. Signs: ListBuckets or ListObjects from an unusual identity or address."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Data from Cloud Storage",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1530"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "collection"
+    }
+   ],
+   "description": "Adversaries read data from object storage like S3 or GCS. Denied GetObject attempts on sensitive buckets right after a suspicious sign-in indicate intent even if they failed."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Account Manipulation: Additional Cloud Credentials",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1098.001"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ],
+   "description": "Creating new access keys or service-account keys so access survives a password reset. Signs: CreateAccessKey or CreateServiceAccountKey by an identity that was just compromised."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Account Manipulation: Additional Cloud Roles",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1098.003"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "privilege-escalation"
+    }
+   ],
+   "description": "Granting extra permissions such as AdministratorAccess or roles/owner to an identity the adversary controls. Any unexpected admin grant should be treated as high risk."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Create Account: Cloud Account",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1136.003"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ],
+   "description": "Creating new IAM users or login profiles as a backdoor."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Impair Defenses: Disable or Modify Cloud Logs",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1562.008"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Stopping or deleting audit logging (CloudTrail StopLogging or DeleteTrail, GCP log sink deletion) to hide activity. Almost never legitimate without a change ticket; treat as high risk."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Unsecured Credentials: Cloud Secrets",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1552.005"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "credential-access"
+    }
+   ],
+   "description": "Reading secrets from secret managers or instance metadata. GetSecretValue by an unexpected identity suggests credential theft."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Network Service Discovery",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1046"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "discovery"
+    }
+   ],
+   "description": "Scanning ports to find exposed services. Internet-wide scanning by search engines and research projects is constant background noise; rejected probes from those networks are benign. Accepted connections to sensitive ports such as SSH, RDP or databases deserve review."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Exploit Public-Facing Application",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1190"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "description": "Exploiting a vulnerability in an internet-facing service. Opening services to 0.0.0.0/0 increases exposure; ports 80 and 443 for public websites are expected, others are not."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Transfer Data to Cloud Account",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1537"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "exfiltration"
+    }
+   ],
+   "description": "Moving data to an account the adversary controls, for example by sharing snapshots or changing bucket policies. Large unexpected egress is a related signal."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Data Destruction",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1485"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "impact"
+    }
+   ],
+   "description": "Deleting buckets, instances or backups. Critical when performed by a compromised identity. Response actions that delete resources must stay manual."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Multi-Factor Authentication Request Generation",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1621"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "credential-access"
+    }
+   ],
+   "description": "Flooding a user with MFA prompts hoping they approve one. Signs: many MFA challenges or failures for one user in a short time."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Valid Accounts",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1078"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ],
+   "description": "Signing in with a real account whose password was guessed or stolen. On Windows: a successful logon (event 4624) right after many failures (4625) for the same account. Response: disable the account, change its password, review what it did."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Create Account: Local Account",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1136.001"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ],
+   "description": "Adding a new local user (Windows event 4720) so the attacker can come back later. Check that someone on your team created it; otherwise remove it."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Create or Modify System Process: Windows Service",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1543.003"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "privilege-escalation"
+    }
+   ],
+   "description": "Installing a new Windows service (System event 7045) that runs a program at every start, often with SYSTEM rights. Legitimate software does this too; unknown services from temp folders are suspicious."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Indicator Removal: Clear Windows Event Logs",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1070.001"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Clearing the Security log (event 1102) to erase evidence. Rarely legitimate; treat as high risk."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Account Manipulation",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1098"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "privilege-escalation"
+    }
+   ],
+   "description": "Adding an account to a powerful group such as Administrators or Remote Desktop Users (events 4728, 4732, 4756)."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Remote Services: Remote Desktop Protocol",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1021.001"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "lateral-movement"
+    }
+   ],
+   "description": "Signing in over Remote Desktop (logon type 10). Password guessing against RDP exposed to a network is very common; turn RDP off if not needed or restrict it."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Command and Scripting Interpreter: PowerShell",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1059.001"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "execution"
+    }
+   ],
+   "description": "Running PowerShell, often with encoded or downloaded commands (-EncodedCommand, IEX, DownloadString) to hide what it does."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Remote Services: SSH",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1021.004"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "lateral-movement"
+    }
+   ],
+   "description": "Adversaries sign in to Linux and Mac computers over SSH with valid or guessed credentials. Signs: SSH sign-ins from unfamiliar addresses, especially right after many failed attempts. Mitigate by allowing only SSH keys, turning off password sign-in, and limiting who can connect."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Indicator Removal: Clear Linux or Mac System Logs",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1070.002"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Adversaries delete or empty system logs (journald, /var/log) to hide what they did. Signs: commands that vacuum the journal or remove or truncate files under /var/log. Treat the computer as compromised and keep a copy of logs on another machine."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Create or Modify System Process: Systemd Service",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1543.002"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ],
+   "description": "Adversaries add or enable a systemd service so their program starts again after every reboot. Signs: a newly enabled service nobody on the team recognises, especially one that runs from a home or temporary folder. Check what it runs, then disable and remove it."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Command and Scripting Interpreter: Unix Shell",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1059.004"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "execution"
+    }
+   ],
+   "description": "Adversaries run shell commands to download tools, open reverse shells or change permissions. Signs: commands piping downloads into sh or bash, connections to /dev/tcp, decoding base64 into a shell, or setting the setuid bit. Find who ran them and why."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Email Collection: Email Forwarding Rule",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1114.003"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "collection"
+    }
+   ],
+   "description": "Adversaries who get into a mailbox set up forwarding or an inbox rule that sends copies of mail to an address they control, so they keep reading it even after the password is changed. Signs: a new forwarding address outside the company. Remove the rule and the forwarding, then reset the password."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Modify Authentication Process: Multi-Factor Authentication",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1556.006"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Adversaries turn off or weaken two-step verification on an account they control so they can sign in with the password alone. Signs: two-step verification disabled without a request from the person. Turn it back on and find out who changed it."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Hide Artifacts: Email Hiding Rules",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1564.008"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Adversaries create inbox rules that delete or move incoming mail (for example security alerts or replies from a bank) so the real owner doesn't notice. Signs: rules that delete messages or move them to rarely used folders. Remove the rule."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Scheduled Task/Job: Scheduled Task",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1053.005"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ],
+   "description": "Adversaries create Windows scheduled tasks so their program starts again at logon, at boot or on a timer. Signs: tasks that run PowerShell with encoded commands, or programs from AppData, Temp or Downloads. Delete unknown tasks and scan the computer."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Impair Defenses: Disable or Modify Tools",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1562.001"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Adversaries turn off antivirus or monitoring (for example Microsoft Defender real-time protection), add exclusions so their files are not scanned, or delete monitoring tasks. Turn protection back on, remove unknown exclusions and investigate what happened just before."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Data Encrypted for Impact",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1486"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "impact"
+    }
+   ],
+   "description": "Ransomware encrypts files and renames them, then leaves notes asking for payment. Disconnect the computer from the network at once, keep it powered on, and restore from backups that were not connected."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Inhibit System Recovery",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1490"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "impact"
+    }
+   ],
+   "description": "Before encrypting, ransomware deletes Windows shadow copies and backups (vssadmin delete shadows, wbadmin delete catalog, bcdedit recoveryenabled no) so files cannot be restored. Treat as an attack in progress."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "User Execution: Malicious File",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1204.002"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "execution"
+    }
+   ],
+   "description": "A person opens a harmful file (email attachment, download, USB stick). Antivirus detections usually point to the file. Delete it, scan the computer and find out where it came from."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "LSASS Memory",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1003.001"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "credential-access"
+    }
+   ],
+   "description": "Attackers copy the memory of the Windows process that holds sign-in secrets (LSASS) and read passwords and hashes from it. Assume every account used on that computer is exposed: disconnect it, then change those passwords from a clean computer."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Security Account Manager",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1003.002"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "credential-access"
+    }
+   ],
+   "description": "Attackers save the SAM and SECURITY parts of the registry to crack local account passwords offline. Change local administrator passwords and check for other accounts the attacker may have added."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "NTDS",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1003.003"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "credential-access"
+    }
+   ],
+   "description": "Attackers use shadow copies or ntdsutil to copy locked password files (NTDS.dit, SAM). On a domain controller this exposes every password in the company; reset passwords and the krbtgt account."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Disable Windows Event Logging",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1562.002"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Attackers switch off audit policy or the event log service so their next steps leave no record. Turn logging back on and treat anything after this point as unseen activity."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "System Binary Proxy Execution",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1218"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Attackers run their code through trusted Windows programs so it looks legitimate and slips past protection."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Compiled HTML File",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1218.001"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Malicious .chm help files run scripts when opened with hh.exe. Find where the file came from (email, download) and remove it."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Control Panel",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1218.002"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "A .cpl file is a DLL that control.exe runs. Attackers drop one in a user folder and open it to run code."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "CMSTP",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1218.003"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "cmstp.exe installs connection profiles; a crafted .inf file lets attackers run code and bypass User Account Control."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "InstallUtil",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1218.004"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "InstallUtil.exe from .NET can run code inside any DLL. Attackers use it to run payloads under a Microsoft-signed name."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Mshta",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1218.005"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "mshta.exe runs HTML applications and inline JavaScript/VBScript, often fetched from the internet. A common first step of malware."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Regsvr32",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1218.010"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "regsvr32.exe can load a remote script (scrobj.dll, /i:http...), known as Squiblydoo, to run code without writing files."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Rundll32",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1218.011"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "rundll32.exe can run script code or exported functions; attackers use it to run payloads and to dump LSASS with comsvcs.dll."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Mavinject",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1218.013"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "mavinject.exe can inject a DLL into a running process, hiding malicious code inside a legitimate program."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "MSBuild",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1127.001"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "MSBuild.exe compiles and runs code from a project file. On non-developer machines, a project file in an odd folder means someone is running code."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "XSL Script Processing",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1220"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "wmic /format can load an XSL style sheet with embedded script, a way to run code from a remote file."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Windows Management Instrumentation",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1047"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "execution"
+    }
+   ],
+   "description": "WMI lets someone start programs on local or remote computers. Attackers use wmic /node to move between machines."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "BITS Jobs",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1197"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Background Intelligent Transfer Service downloads files quietly. Attackers use bitsadmin to fetch tools and keep them running."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Ingress Tool Transfer",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1105"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "command-and-control"
+    }
+   ],
+   "description": "Attackers download more tools onto a computer they control, often using built-in programs like certutil or bitsadmin."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Disable or Modify System Firewall",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1562.004"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Opening ports, forwarding traffic or switching off the firewall lets attackers reach the computer from outside. Remove the rule and check what connected."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Logon Script (Windows)",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1037.001"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ],
+   "description": "A logon script set in HKCU\\Environment (UserInitMprLogonScript) runs every time the user signs in. Remove the value and the script it points to."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Tool",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1588.002"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    }
+   ],
+   "description": "Known attacker tools (Rubeus, Seatbelt, SharpHound, LaZagne...) collect passwords and map the network. Their presence means someone is actively attacking."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Service Execution",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1569.002"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "execution"
+    }
+   ],
+   "description": "PsExec and similar tools create a temporary service to run commands as SYSTEM or on another computer. Check whether IT staff ran it."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Process Injection",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1055"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "Malware runs its code inside another, trusted process (explorer, notepad, svchost) to hide and to borrow that process's rights. Isolate the computer and scan it offline."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Process Hollowing",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1055.012"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-evasion"
+    }
+   ],
+   "description": "A legitimate program is started and its code is swapped for malicious code while it runs, so the process looks harmless in Task Manager."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Registry Run Keys / Startup Folder",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1547.001"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ],
+   "description": "Programs listed under the Run keys or placed in a Startup folder start at every sign-in. Malware adds itself here to survive restarts; remove the entry and the file it points to."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Image File Execution Options Injection",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1546.012"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ],
+   "description": "IFEO Debugger, SilentProcessExit or Winlogon values make Windows start another program alongside a system tool. Remove the value and check the program it points to."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Bypass User Account Control",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1548.002"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "privilege-escalation"
+    }
+   ],
+   "description": "Registry tricks (ms-settings, mscfile shell commands) make auto-elevating Windows tools launch the attacker's program with admin rights and no prompt."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Windows Management Instrumentation Event Subscription",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1546.003"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ],
+   "description": "A WMI filter, consumer and binding run a command when an event happens, invisibly and across restarts. Remove all three parts."
+  },
+  {
+   "type": "attack-pattern",
+   "name": "Application Layer Protocol",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1071"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "command-and-control"
+    }
+   ],
+   "description": "Remote-control tools talk to the attacker over normal protocols and local named pipes. Known pipe names of attack frameworks are a strong sign of an active intrusion."
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+[
+ {
+  "insertId": "gcp-0000",
+  "timestamp": "2026-11-18T02:00:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0001",
+  "timestamp": "2026-11-18T02:17:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0002",
+  "timestamp": "2026-11-18T02:34:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0003",
+  "timestamp": "2026-11-18T02:51:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0004",
+  "timestamp": "2026-11-18T03:08:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0005",
+  "timestamp": "2026-11-18T03:25:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0006",
+  "timestamp": "2026-11-18T03:42:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0007",
+  "timestamp": "2026-11-18T03:59:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0008",
+  "timestamp": "2026-11-18T04:16:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0009",
+  "timestamp": "2026-11-18T04:33:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0010",
+  "timestamp": "2026-11-18T04:50:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0011",
+  "timestamp": "2026-11-18T05:07:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0012",
+  "timestamp": "2026-11-18T05:24:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0013",
+  "timestamp": "2026-11-18T05:41:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0014",
+  "timestamp": "2026-11-18T05:58:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0015",
+  "timestamp": "2026-11-18T06:15:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0016",
+  "timestamp": "2026-11-18T06:32:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0017",
+  "timestamp": "2026-11-18T06:49:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0018",
+  "timestamp": "2026-11-18T07:06:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0019",
+  "timestamp": "2026-11-18T07:23:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0020",
+  "timestamp": "2026-11-18T07:40:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0021",
+  "timestamp": "2026-11-18T07:57:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0022",
+  "timestamp": "2026-11-18T08:14:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0023",
+  "timestamp": "2026-11-18T08:31:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ },
+ {
+  "insertId": "gcp-0024",
+  "timestamp": "2026-11-18T08:48:00Z",
+  "logName": "projects/acme-analytics/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "acme-analytics"
+   }
+  },
+  "protoPayload": {
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/acme-events",
+   "authenticationInfo": {
+    "principalEmail": "etl@acme-analytics.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.5",
+    "callerSuppliedUserAgent": "gcloud-python"
+   },
+   "status": {}
+  }
+ }
+]

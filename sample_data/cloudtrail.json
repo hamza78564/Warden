@@ -1,0 +1,2511 @@
+{
+ "Records": [
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995370-4622",
+   "eventTime": "2026-11-18T09:49:30Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794996360-2918",
+   "eventTime": "2026-11-18T10:06:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794967500-5919",
+   "eventTime": "2026-11-18T02:05:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794974520-7850",
+   "eventTime": "2026-11-18T04:02:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794973740-9387",
+   "eventTime": "2026-11-18T03:49:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995136-2408",
+   "eventTime": "2026-11-18T09:45:36Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ListBuckets-1794995760-4374",
+   "eventTime": "2026-11-18T09:56:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev",
+    "accessKeyId": "ASIAZ3EXAMPLE7Q2F"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794994956-7468",
+   "eventTime": "2026-11-18T09:42:36Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995406-3181",
+   "eventTime": "2026-11-18T09:50:06Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794976080-6604",
+   "eventTime": "2026-11-18T04:28:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995226-2486",
+   "eventTime": "2026-11-18T09:47:06Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794994020-8564",
+   "eventTime": "2026-11-18T09:27:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794979200-1642",
+   "eventTime": "2026-11-18T05:20:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-AuthorizeSecurityGroupIngress-1794989520-6924",
+   "eventTime": "2026-11-18T08:12:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "AuthorizeSecurityGroupIngress",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "140.82.112.33",
+   "userAgent": "aws-sdk-go-v2/1.30 github-actions",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/github-deploy/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": {
+    "groupId": "sg-0web443",
+    "ipPermissions": {
+     "items": [
+      {
+       "ipProtocol": "tcp",
+       "fromPort": 443,
+       "toPort": 443,
+       "ipRanges": {
+        "items": [
+         {
+          "cidrIp": "0.0.0.0/0"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995424-5744",
+   "eventTime": "2026-11-18T09:50:24Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995586-7101",
+   "eventTime": "2026-11-18T09:53:06Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794998700-4575",
+   "eventTime": "2026-11-18T10:45:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794981540-6572",
+   "eventTime": "2026-11-18T05:59:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995118-1614",
+   "eventTime": "2026-11-18T09:45:18Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794991680-7320",
+   "eventTime": "2026-11-18T08:48:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794966720-2341",
+   "eventTime": "2026-11-18T01:52:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794990900-5662",
+   "eventTime": "2026-11-18T08:35:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-GetObject-1794995880-9711",
+   "eventTime": "2026-11-18T09:58:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev",
+    "accessKeyId": "ASIAZ3EXAMPLE7Q2F"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": {
+    "bucketName": "acme-customer-backups",
+    "key": "2026-11-17/db.dump.gz"
+   },
+   "responseElements": null,
+   "errorCode": "AccessDenied",
+   "errorMessage": "Access Denied"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995496-2929",
+   "eventTime": "2026-11-18T09:51:36Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ListUsers-1794995820-9133",
+   "eventTime": "2026-11-18T09:57:00Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "ListUsers",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev",
+    "accessKeyId": "ASIAZ3EXAMPLE7Q2F"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995190-2144",
+   "eventTime": "2026-11-18T09:46:30Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794976860-3490",
+   "eventTime": "2026-11-18T04:41:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794969060-9111",
+   "eventTime": "2026-11-18T02:31:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795004160-2320",
+   "eventTime": "2026-11-18T12:16:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-GetCallerIdentity-1794995700-1976",
+   "eventTime": "2026-11-18T09:55:00Z",
+   "eventSource": "sts.amazonaws.com",
+   "eventName": "GetCallerIdentity",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev",
+    "accessKeyId": "ASIAZ3EXAMPLE7Q2F"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794971400-5717",
+   "eventTime": "2026-11-18T03:10:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-GetObject-1794927600-6146",
+   "eventTime": "2026-11-17T15:00:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.3.15",
+   "userAgent": "aws-cli/2.17.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev",
+    "accessKeyId": "AKIAZ3EXAMPLE7Q2F"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": {
+    "bucketName": "acme-app-assets",
+    "key": "logo.png"
+   },
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995010-9779",
+   "eventTime": "2026-11-18T09:43:30Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795002600-7405",
+   "eventTime": "2026-11-18T11:50:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995550-2688",
+   "eventTime": "2026-11-18T09:52:30Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795008060-3243",
+   "eventTime": "2026-11-18T13:21:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795000260-3119",
+   "eventTime": "2026-11-18T11:11:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995478-9858",
+   "eventTime": "2026-11-18T09:51:18Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795006500-7580",
+   "eventTime": "2026-11-18T12:55:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794978420-7909",
+   "eventTime": "2026-11-18T05:07:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995460-3363",
+   "eventTime": "2026-11-18T09:51:00Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794993240-1369",
+   "eventTime": "2026-11-18T09:14:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794984660-2126",
+   "eventTime": "2026-11-18T06:51:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795003380-9134",
+   "eventTime": "2026-11-18T12:03:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794988560-1994",
+   "eventTime": "2026-11-18T07:56:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794989340-6072",
+   "eventTime": "2026-11-18T08:09:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794987780-2064",
+   "eventTime": "2026-11-18T07:43:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795007280-5552",
+   "eventTime": "2026-11-18T13:08:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794965160-3945",
+   "eventTime": "2026-11-18T01:26:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795001040-5056",
+   "eventTime": "2026-11-18T11:24:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794994992-2186",
+   "eventTime": "2026-11-18T09:43:12Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794999480-5709",
+   "eventTime": "2026-11-18T10:58:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995622-9974",
+   "eventTime": "2026-11-18T09:53:42Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794997140-9088",
+   "eventTime": "2026-11-18T10:19:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794970620-8353",
+   "eventTime": "2026-11-18T02:57:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995532-3961",
+   "eventTime": "2026-11-18T09:52:12Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995082-9313",
+   "eventTime": "2026-11-18T09:44:42Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794995580-3753",
+   "eventTime": "2026-11-18T09:53:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795009620-5561",
+   "eventTime": "2026-11-18T13:47:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794987000-8767",
+   "eventTime": "2026-11-18T07:30:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794994974-1791",
+   "eventTime": "2026-11-18T09:42:54Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995604-2596",
+   "eventTime": "2026-11-18T09:53:24Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995298-4657",
+   "eventTime": "2026-11-18T09:48:18Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995172-7851",
+   "eventTime": "2026-11-18T09:46:12Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995280-3028",
+   "eventTime": "2026-11-18T09:48:00Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794968280-9604",
+   "eventTime": "2026-11-18T02:18:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995388-1763",
+   "eventTime": "2026-11-18T09:49:48Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995064-1950",
+   "eventTime": "2026-11-18T09:44:24Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995352-1812",
+   "eventTime": "2026-11-18T09:49:12Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995046-6991",
+   "eventTime": "2026-11-18T09:44:06Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794982320-6737",
+   "eventTime": "2026-11-18T06:12:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794972180-2199",
+   "eventTime": "2026-11-18T03:23:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995154-8104",
+   "eventTime": "2026-11-18T09:45:54Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794997920-1965",
+   "eventTime": "2026-11-18T10:32:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794964380-5070",
+   "eventTime": "2026-11-18T01:13:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794983880-8474",
+   "eventTime": "2026-11-18T06:38:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794963600-5911",
+   "eventTime": "2026-11-18T01:00:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794979980-2271",
+   "eventTime": "2026-11-18T05:33:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794969840-6627",
+   "eventTime": "2026-11-18T02:44:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995028-2542",
+   "eventTime": "2026-11-18T09:43:48Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794986220-5422",
+   "eventTime": "2026-11-18T07:17:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794975300-3702",
+   "eventTime": "2026-11-18T04:15:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995208-4943",
+   "eventTime": "2026-11-18T09:46:48Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995640-2028",
+   "eventTime": "2026-11-18T09:54:00Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Success"
+   },
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794980760-6140",
+   "eventTime": "2026-11-18T05:46:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794985440-2533",
+   "eventTime": "2026-11-18T07:04:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-GetObject-1794931200-8628",
+   "eventTime": "2026-11-17T16:00:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.3.15",
+   "userAgent": "aws-cli/2.17.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev",
+    "accessKeyId": "AKIAZ3EXAMPLE7Q2F"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": {
+    "bucketName": "acme-app-assets",
+    "key": "logo.png"
+   },
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794977640-9011",
+   "eventTime": "2026-11-18T04:54:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795008840-8053",
+   "eventTime": "2026-11-18T13:34:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995244-7955",
+   "eventTime": "2026-11-18T09:47:24Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794994920-6305",
+   "eventTime": "2026-11-18T09:42:00Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995568-4078",
+   "eventTime": "2026-11-18T09:52:48Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995514-6054",
+   "eventTime": "2026-11-18T09:51:54Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995334-7499",
+   "eventTime": "2026-11-18T09:48:54Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794983100-9137",
+   "eventTime": "2026-11-18T06:25:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794972960-2934",
+   "eventTime": "2026-11-18T03:36:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794994938-3471",
+   "eventTime": "2026-11-18T09:42:18Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795001820-7519",
+   "eventTime": "2026-11-18T11:37:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794990120-8301",
+   "eventTime": "2026-11-18T08:22:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795005720-8359",
+   "eventTime": "2026-11-18T12:42:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1795004940-3725",
+   "eventTime": "2026-11-18T12:29:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995316-2013",
+   "eventTime": "2026-11-18T09:48:36Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995100-4517",
+   "eventTime": "2026-11-18T09:45:00Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995262-1968",
+   "eventTime": "2026-11-18T09:47:42Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-ConsoleLogin-1794995442-7867",
+   "eventTime": "2026-11-18T09:50:42Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "185.220.101.41",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Failure"
+   },
+   "errorCode": "Failed authentication",
+   "errorMessage": "Failed authentication",
+   "additionalEventData": {
+    "MFAUsed": "No",
+    "LoginTo": "https://console.aws.amazon.com/"
+   }
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-GetSecretValue-1794933000-8424",
+   "eventTime": "2026-11-17T16:30:00Z",
+   "eventSource": "secretsmanager.amazonaws.com",
+   "eventName": "GetSecretValue",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.3.15",
+   "userAgent": "aws-cli/2.17.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev",
+    "accessKeyId": "AKIAZ3EXAMPLE7Q2F"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": {
+    "secretId": "prod/db-password"
+   },
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794992460-6685",
+   "eventTime": "2026-11-18T09:01:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-GetObject-1794924000-8005",
+   "eventTime": "2026-11-17T14:00:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.3.15",
+   "userAgent": "aws-cli/2.17.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:iam::123456789012:user/dev",
+    "accountId": "123456789012",
+    "userName": "dev",
+    "accessKeyId": "AKIAZ3EXAMPLE7Q2F"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": {
+    "bucketName": "acme-app-assets",
+    "key": "logo.png"
+   },
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794965940-4999",
+   "eventTime": "2026-11-18T01:39:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  },
+  {
+   "eventVersion": "1.09",
+   "eventID": "ct-DescribeInstances-1794994800-6823",
+   "eventTime": "2026-11-18T09:40:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "10.0.1.20",
+   "userAgent": "aws-sdk-python/1.35",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AIDAXXXXXXXXXXXXXXXX",
+    "arn": "arn:aws:sts::123456789012:assumed-role/monitoring/session",
+    "accountId": "123456789012"
+   },
+   "recipientAccountId": "123456789012",
+   "requestParameters": null,
+   "responseElements": null
+  }
+ ]
+}

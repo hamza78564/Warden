@@ -1,0 +1,18 @@
+# Core (required)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+numpy>=1.26
+scikit-learn>=1.4
+reportlab>=4.0
+cryptography>=42          # certificate for the entrance other computers send to
+
+# Optional — enable when you need them
+# boto3>=1.34                 # AWS pull connector + live response actions
+# sentence-transformers>=3.0  # all-MiniLM-L6-v2 embeddings (otherwise TF-IDF)
+# faiss-cpu>=1.8              # FAISS vector store (otherwise exact numpy search)
+# langchain-text-splitters    # LangChain RecursiveCharacterTextSplitter
+# geoip2>=4.8                 # MaxMind GeoLite2 lookups
+
+# Dev
+pytest>=8

@@ -1,0 +1,7 @@
+WARDEN - quick start (Windows)
+
+1. Double-click  Setup-Warden.bat   and click Yes when Windows asks.
+2. Wait until it says "Done". Your browser opens Warden by itself.
+3. In Warden, open Settings to get alerts on your phone (Telegram).
+
+To remove Warden later: double-click Uninstall-Warden.bat (your data is kept).

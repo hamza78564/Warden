@@ -1,0 +1,14 @@
+{
+  "_comment": "OPTIONAL and separate from the read-only role. Only needed if you enable one-click actions (WARDEN_ENABLE_LIVE_ACTIONS=1). Every action still requires a human click in Warden. No delete permissions are granted on purpose.",
+  "RoleName": "WardenResponder",
+  "PermissionsPolicy": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {"Sid": "BlockAddresses", "Effect": "Allow",
+       "Action": ["ec2:CreateNetworkAclEntry", "ec2:DescribeNetworkAcls", "wafv2:GetIPSet", "wafv2:UpdateIPSet"], "Resource": "*"},
+      {"Sid": "QuarantineUsersAndKeys", "Effect": "Allow",
+       "Action": ["iam:PutUserPolicy", "iam:UpdateAccessKey", "iam:GetAccessKeyLastUsed"], "Resource": "arn:aws:iam::*:user/*"},
+      {"Sid": "RestoreLogging", "Effect": "Allow", "Action": ["cloudtrail:StartLogging", "cloudtrail:DescribeTrails"], "Resource": "*"}
+    ]
+  }
+}

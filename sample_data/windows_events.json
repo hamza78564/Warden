@@ -1,0 +1,751 @@
+[
+ {
+  "ts": "2026-11-18T00:00:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1001,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T00:07:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1002,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T00:14:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1003,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T00:21:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1004,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T00:28:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1005,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T00:35:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1006,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T00:42:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1007,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T00:49:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1008,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T00:56:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1009,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T01:03:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1010,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T01:10:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1011,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T01:17:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1012,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T01:24:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1013,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T01:31:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1014,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T01:38:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1015,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T01:45:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1016,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T01:52:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1017,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T01:59:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1018,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:06:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1019,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:13:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1020,
+  "data": {
+   "TargetUserName": "SYSTEM",
+   "LogonType": "5",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T00:03:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1021,
+  "data": {
+   "TargetUserName": "SARA-LAPTOP$",
+   "LogonType": "3",
+   "IpAddress": "-"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:10:00.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1022,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:10:20.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1023,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:10:40.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1024,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:11:00.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1025,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:11:20.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1026,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:11:40.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1027,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:12:00.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1028,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:12:20.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1029,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:12:40.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1030,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:13:00.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1031,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:13:20.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1032,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:13:40.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1033,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:14:00.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1034,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:14:20.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1035,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:14:40.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1036,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:15:00.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1037,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:15:20.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1038,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:15:40.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1039,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:16:00.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1040,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:16:20.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1041,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:16:40.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1042,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:17:00.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1043,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:17:20.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1044,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:17:40.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1045,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:18:00.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1046,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI",
+   "Status": "0xc000006d",
+   "SubStatus": "0xc000006a"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:19:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1047,
+  "data": {
+   "TargetUserName": "Administrator",
+   "LogonType": "10",
+   "IpAddress": "192.168.1.77",
+   "WorkstationName": "KALI"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:21:00.0000000Z",
+  "event_id": 4720,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1048,
+  "data": {
+   "SubjectUserName": "Administrator",
+   "TargetUserName": "support_tmp",
+   "TargetSid": "S-1-5-21-1111-2222-3333-1004"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:21:30.0000000Z",
+  "event_id": 4732,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1049,
+  "data": {
+   "SubjectUserName": "Administrator",
+   "TargetUserName": "Administrators",
+   "MemberName": "-",
+   "MemberSid": "S-1-5-21-1111-2222-3333-1004"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:23:00.0000000Z",
+  "event_id": 7045,
+  "computer": "SARA-LAPTOP",
+  "log": "System",
+  "record_id": 1050,
+  "data": {
+   "ServiceName": "UpdaterSvc",
+   "ImagePath": "C:\\Users\\Public\\upd.exe",
+   "ServiceType": "user mode service",
+   "StartType": "auto start",
+   "AccountName": "LocalSystem"
+  }
+ },
+ {
+  "ts": "2026-11-18T02:25:00.0000000Z",
+  "event_id": 1102,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1051,
+  "data": {
+   "SubjectUserName": "Administrator"
+  }
+ },
+ {
+  "ts": "2026-11-18T08:00:00.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1052,
+  "data": {
+   "TargetUserName": "sara",
+   "LogonType": "2",
+   "IpAddress": "127.0.0.1"
+  }
+ },
+ {
+  "ts": "2026-11-18T13:05:00.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1053,
+  "data": {
+   "TargetUserName": "sara",
+   "LogonType": "7",
+   "IpAddress": "127.0.0.1"
+  }
+ },
+ {
+  "ts": "2026-11-18T13:05:10.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1054,
+  "data": {
+   "TargetUserName": "sara",
+   "LogonType": "7",
+   "IpAddress": "127.0.0.1"
+  }
+ },
+ {
+  "ts": "2026-11-18T13:05:20.0000000Z",
+  "event_id": 4625,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1055,
+  "data": {
+   "TargetUserName": "sara",
+   "LogonType": "7",
+   "IpAddress": "127.0.0.1"
+  }
+ },
+ {
+  "ts": "2026-11-18T13:05:40.0000000Z",
+  "event_id": 4624,
+  "computer": "SARA-LAPTOP",
+  "log": "Security",
+  "record_id": 1056,
+  "data": {
+   "TargetUserName": "sara",
+   "LogonType": "7",
+   "IpAddress": "127.0.0.1"
+  }
+ }
+]

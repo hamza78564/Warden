@@ -1,0 +1,102 @@
+<!--
+  Warden's Sysmon settings: record only what Warden's rules use, so the log stays small and the computer fast.
+  Matches backend/warden/normalize/sysmon.py. Installed by Install-Sysmon.ps1.
+
+  Logged:  program starts (1), code pushed into other programs (8), access to LSASS / password memory (10),
+           LSASS dump files and files put in Startup folders (11), autorun / hijack / security registry keys (12, 13),
+           attacker tool pipes (17, 18), WMI triggers (19, 20, 21), programs swapped while running (25).
+  Off:     network connections, DNS, DLL loads, file deletes and everything else.
+-->
+<Sysmon schemaversion="4.90">
+  <HashAlgorithms>sha256</HashAlgorithms>
+  <CheckRevocation/>
+  <EventFiltering>
+
+    <!-- 1: every program start (Warden's collector keeps only suspicious command lines) -->
+    <RuleGroup name="Warden process start" groupRelation="or">
+      <ProcessCreate onmatch="exclude"/>
+    </RuleGroup>
+
+    <!-- 8: remote threads, minus Windows' own constant ones -->
+    <RuleGroup name="Warden remote thread" groupRelation="or">
+      <CreateRemoteThread onmatch="exclude">
+        <SourceImage condition="is">C:\Windows\System32\csrss.exe</SourceImage>
+        <SourceImage condition="is">C:\Windows\System32\wininit.exe</SourceImage>
+        <SourceImage condition="is">C:\Windows\System32\dwm.exe</SourceImage>
+        <SourceImage condition="is">C:\Windows\System32\audiodg.exe</SourceImage>
+      </CreateRemoteThread>
+    </RuleGroup>
+
+    <!-- 10: only access to LSASS -->
+    <RuleGroup name="Warden lsass" groupRelation="or">
+      <ProcessAccess onmatch="include">
+        <TargetImage condition="end with">\lsass.exe</TargetImage>
+      </ProcessAccess>
+    </RuleGroup>
+
+    <!-- 11: dump files and the Startup folders -->
+    <RuleGroup name="Warden files" groupRelation="or">
+      <FileCreate onmatch="include">
+        <TargetFilename condition="contains">\Start Menu\Programs\Startup\</TargetFilename>
+        <TargetFilename condition="end with">.dmp</TargetFilename>
+      </FileCreate>
+    </RuleGroup>
+
+    <!-- 12, 13, 14: registry places attackers change -->
+    <RuleGroup name="Warden registry" groupRelation="or">
+      <RegistryEvent onmatch="include">
+        <TargetObject condition="contains">\CurrentVersion\Run</TargetObject>
+        <TargetObject condition="contains">\Policies\Explorer\Run</TargetObject>
+        <TargetObject condition="contains">\Image File Execution Options\</TargetObject>
+        <TargetObject condition="contains">\SilentProcessExit\</TargetObject>
+        <TargetObject condition="end with">\Winlogon\Userinit</TargetObject>
+        <TargetObject condition="end with">\Winlogon\Shell</TargetObject>
+        <TargetObject condition="end with">\Environment\UserInitMprLogonScript</TargetObject>
+        <TargetObject condition="contains">\shell\open\command</TargetObject>
+        <TargetObject condition="end with">\Policies\System\EnableLUA</TargetObject>
+        <TargetObject condition="end with">\Services\EventLog\Start</TargetObject>
+        <TargetObject condition="contains">\Control\MiniNt</TargetObject>
+        <TargetObject condition="end with">ProcessCreationIncludeCmdLine_Enabled</TargetObject>
+        <TargetObject condition="end with">\Terminal Server\fDenyTSConnections</TargetObject>
+      </RegistryEvent>
+    </RuleGroup>
+
+    <!-- 17, 18: pipe names of attack frameworks -->
+    <RuleGroup name="Warden pipes" groupRelation="or">
+      <PipeEvent onmatch="include">
+        <PipeName condition="begin with">\msagent_</PipeName>
+        <PipeName condition="begin with">\postex_</PipeName>
+        <PipeName condition="begin with">\status_</PipeName>
+        <PipeName condition="begin with">\MSSE-</PipeName>
+        <PipeName condition="is">\gruntsvc</PipeName>
+        <PipeName condition="begin with">\RemCom_communic</PipeName>
+      </PipeEvent>
+    </RuleGroup>
+
+    <!-- 19, 20, 21: WMI triggers (rare on small-office computers) -->
+    <RuleGroup name="Warden wmi" groupRelation="or">
+      <WmiEvent onmatch="exclude"/>
+    </RuleGroup>
+
+    <!-- 25: programs swapped while running -->
+    <RuleGroup name="Warden tampering" groupRelation="or">
+      <ProcessTampering onmatch="exclude"/>
+    </RuleGroup>
+
+    <!-- Everything else off -->
+    <RuleGroup name="Warden off" groupRelation="or">
+      <FileCreateTime onmatch="include"/>
+      <NetworkConnect onmatch="include"/>
+      <ProcessTerminate onmatch="include"/>
+      <DriverLoad onmatch="include"/>
+      <ImageLoad onmatch="include"/>
+      <RawAccessRead onmatch="include"/>
+      <FileCreateStreamHash onmatch="include"/>
+      <DnsQuery onmatch="include"/>
+      <FileDelete onmatch="include"/>
+      <ClipboardChange onmatch="include"/>
+      <FileDeleteDetected onmatch="include"/>
+    </RuleGroup>
+
+  </EventFiltering>
+</Sysmon>

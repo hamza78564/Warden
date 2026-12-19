@@ -1,0 +1,25 @@
+{
+  "_comment": "Offline starter intel bundled with Warden so triage works without API keys. Add real feeds via env keys (see enrich.py). Ranges are illustrative starter data; keep them updated.",
+  "known_bad_ips": [
+    {"ip": "185.220.101.41", "reputation": 94, "note": "Tor exit node repeatedly reported for password-guessing (brute force) attacks"}
+  ],
+  "known_bad_networks": [
+    {"cidr": "185.220.100.0/22", "reputation": 80, "note": "Tor exit-node range frequently used for credential attacks"},
+    {"cidr": "45.155.205.0/24", "reputation": 85, "note": "Hosting range associated with mass scanning and exploitation"}
+  ],
+  "known_benign_networks": [
+    {"cidr": "66.249.64.0/19", "org": "Google (Googlebot)", "note": "search-engine crawler"},
+    {"cidr": "40.77.167.0/24", "org": "Microsoft (Bingbot)", "note": "search-engine crawler"},
+    {"cidr": "157.55.39.0/24", "org": "Microsoft (Bingbot)", "note": "search-engine crawler"},
+    {"cidr": "140.82.112.0/20", "org": "GitHub", "note": "GitHub Actions / webhooks"},
+    {"cidr": "71.6.128.0/17", "org": "Shodan", "note": "internet-wide research scanner"}
+  ],
+  "geo": [
+    {"cidr": "185.220.100.0/22", "country": "DE", "org": "Tor exit relays"},
+    {"cidr": "82.212.64.0/18", "country": "JO", "org": "Orange Jordan"},
+    {"cidr": "94.200.0.0/16", "country": "AE", "org": "Etisalat"},
+    {"cidr": "66.249.64.0/19", "country": "US", "org": "Google"},
+    {"cidr": "40.77.0.0/16", "country": "US", "org": "Microsoft"},
+    {"cidr": "140.82.112.0/20", "country": "US", "org": "GitHub"}
+  ]
+}

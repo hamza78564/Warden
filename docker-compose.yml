@@ -1,0 +1,19 @@
+services:
+  warden:
+    build: .
+    ports: ["8000:8000"]
+    env_file: .env
+    volumes: ["warden-data:/data"]
+    restart: unless-stopped
+
+  # Optional: local model so logs never leave your machine (spec 8).
+  # Start with:  docker compose --profile local-llm up
+  # then set WARDEN_LLM_PROVIDER=ollama and OLLAMA_URL=http://ollama:11434
+  ollama:
+    image: ollama/ollama
+    profiles: ["local-llm"]
+    volumes: ["ollama:/root/.ollama"]
+
+volumes:
+  warden-data:
+  ollama:
